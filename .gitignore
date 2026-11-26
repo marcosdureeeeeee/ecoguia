@@ -1,0 +1,13 @@
+# Registros de consultas (datos de usuarios)
+logs/*.jsonl
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+
+# Sistema
+desktop.ini
+Thumbs.db

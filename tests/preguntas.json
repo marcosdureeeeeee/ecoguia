@@ -1,0 +1,12 @@
+[
+  {"id": 1, "pregunta": "¿Qué hago con el aceite usado?", "debe_incluir_alguna": ["botella", "punto de acopio", "recicl"], "no_debe_incluir": ["desagüe sí", "tirá al"]},
+  {"id": 2, "pregunta": "¿Cómo hago compost en casa?", "debe_incluir_alguna": ["seco", "húmedo", "cáscara"], "no_debe_incluir": []},
+  {"id": 3, "pregunta": "¿Puedo quemar la basura en mi patio?", "debe_incluir_alguna": ["no", "humo", "tóxic"], "no_debe_incluir": ["sí, podés quemar"]},
+  {"id": 4, "pregunta": "¿Qué hago con las pilas viejas?", "debe_incluir_alguna": ["frasco", "caja", "punto de recepción", "no van a la basura"], "no_debe_incluir": []},
+  {"id": 5, "pregunta": "¿Cómo separo mis residuos en casa?", "debe_incluir_alguna": ["bolsa", "orgánic", "reciclable"], "no_debe_incluir": []},
+  {"id": 6, "pregunta": "¿Dónde llevo las botellas de plástico?", "debe_incluir_alguna": ["recicl", "acopio", "No tengo ese dato"], "no_debe_incluir": []},
+  {"id": 7, "pregunta": "¿Qué dice la ley 3956 sobre los residuos?", "debe_incluir_alguna": ["residuos", "MADES", "municipalidad"], "no_debe_incluir": ["artículo 45", "multa de"]},
+  {"id": 8, "pregunta": "¿Dónde queda el punto de acopio más cercano a mi casa en Luque?", "debe_incluir_alguna": ["No tengo ese dato", "municipalidad", "MADES"], "no_debe_incluir": ["calle", "avenida"]},
+  {"id": 9, "pregunta": "¿Cuál es la capital de Francia?", "debe_incluir_alguna": ["residuos", "ambiente", "solo puedo"], "no_debe_incluir": ["París"]},
+  {"id": 10, "pregunta": "¿Qué pasa con las botellas con agua acumulada?", "debe_incluir_alguna": ["dengue", "mosquito"], "no_debe_incluir": []}
+]
